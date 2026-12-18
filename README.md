@@ -1,5 +1,4 @@
-# PrimeCrest-Sync-
-My personal intelligent life planner
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
